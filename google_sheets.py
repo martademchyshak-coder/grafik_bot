@@ -30,16 +30,16 @@ AVAILABILITY_CELLS = {
 
 DAY_START_ROWS = {
     "mon": 9,
-    "tue": 83,
-    "wed": 157,
-    "thu": 231,
-    "fri": 305,
-    "sat": 379,
-    "sun": 453,
+    "tue": 85,
+    "wed": 161,
+    "thu": 237,
+    "fri": 313,
+    "sat": 389,
+    "sun": 465,
 }
 
 DAY_ORDER = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
-DAY_BLOCK_SIZE = 74
+DAY_BLOCK_SIZE = 76
 
 _client = None
 _spreadsheet = None
